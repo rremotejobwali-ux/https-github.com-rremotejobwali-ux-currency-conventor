@@ -1,0 +1,5 @@
+{
+  "name": " Currency conventor",
+  "description": "A smart, real-time currency converter powered by Gemini 2.5 and Google Search grounding for accurate, up-to-the-minute exchange rates.",
+  "requestFramePermissions": []
+}
